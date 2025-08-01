@@ -1,0 +1,3 @@
+trading:
+  mode: paper
+  broker: interactive_brokers
